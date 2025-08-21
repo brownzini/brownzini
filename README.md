@@ -1,19 +1,4 @@
-<style>
-  .align-content {
-    display:flex;
-    justify-content: flex-start;
-    align-items:center;
-    gap: 5px;
-  }
 
-  .stacks {
-    display:flex;
-    flex-direction:column;
-    justify-content: flex-start;
-    align-items:flex-start;
-    gap: 5px;
-  }
-</style>
 <img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" min-width="400px" max-width="400px" width="400px" align="right" alt="Computador iuriCode">
 
 <h1>Hello! World.</h1>
